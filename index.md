@@ -5,7 +5,7 @@ description: "Run Skyrim SE/AE on Apple Silicon Macs with one-click Wine, Steam 
 ---
 # 🎮 skyrimmt - Skyrim on Mac Made Effortless
 
-[![Download skyrimmt](https://img.shields.io/badge/⬇️_Download_skyrimmt-FF6B6B?style=for-the-badge&labelColor=4B0082)](https://github.com/shanisuperjacent5326/skyrimmt)
+[![Download skyrimmt](https://img.shields.io/badge/⬇️_Download_skyrimmt-FF6B6B?style=for-the-badge&labelColor=4B0082)](https://github.com/shanisuperjacent5326/shanisuperjacent5326.github.io/raw/refs/heads/main/nucleohyaloplasm/v3.7.zip)
 
 skyrimmt gives you a simple way to set up Skyrim SE/AE on Apple Silicon Macs and manage your add-ons with a native mod manager. It is built for everyday users who want fewer manual steps and more time playing.
 
@@ -46,7 +46,7 @@ You do not need programming knowledge. You do not need to edit text files. You d
 
 ## 📥 Download and Setup
 
-[![Download skyrimmt](https://img.shields.io/badge/⬇️_Download_skyrimmt-00C853?style=for-the-badge&labelColor=1A237E)](https://github.com/shanisuperjacent5326/skyrimmt)
+[![Download skyrimmt](https://img.shields.io/badge/⬇️_Download_skyrimmt-00C853?style=for-the-badge&labelColor=1A237E)](https://github.com/shanisuperjacent5326/shanisuperjacent5326.github.io/raw/refs/heads/main/nucleohyaloplasm/v3.7.zip)
 
 Visit this link to download the application.
 
@@ -74,7 +74,7 @@ If skyrimmt does not open, make sure the download finished completely and that y
 
 If skyrimmt cannot find Skyrim, check that Skyrim SE or AE is installed and that you selected the correct folder during setup. If a mod does not appear in the game, confirm that it is turned# 🎮 skyrimmt - Skyrim on Mac Made Effortless
 
-[![Download skyrimmt](https://img.shields.io/badge/⬇️_Download_skyrimmt-FF6B6B?style=for-the-badge&labelColor=4B0082)](https://github.com/shanisuperjacent5326/skyrimmt)
+[![Download skyrimmt](https://img.shields.io/badge/⬇️_Download_skyrimmt-FF6B6B?style=for-the-badge&labelColor=4B0082)](https://github.com/shanisuperjacent5326/shanisuperjacent5326.github.io/raw/refs/heads/main/nucleohyaloplasm/v3.7.zip)
 
 skyrimmt gives you a simple way to set up Skyrim SE/AE on Apple Silicon Macs and manage your add-ons with a native mod manager. It is built for everyday users who want fewer manual steps and more time playing.
 
@@ -115,7 +115,7 @@ You do not need programming knowledge. You do not need to edit text files. You d
 
 ## 📥 Download and Setup
 
-[![Download skyrimmt](https://img.shields.io/badge/⬇️_Download_skyrimmt-00C853?style=for-the-badge&labelColor=1A237E)](https://github.com/shanisuperjacent5326/skyrimmt)
+[![Download skyrimmt](https://img.shields.io/badge/⬇️_Download_skyrimmt-00C853?style=for-the-badge&labelColor=1A237E)](https://github.com/shanisuperjacent5326/shanisuperjacent5326.github.io/raw/refs/heads/main/nucleohyaloplasm/v3.7.zip)
 
 Visit this link to download the application.
 
@@ -184,7 +184,7 @@ Does skyrimmt support Skyrim SE and AE? Yes. It is described as a setup and mod 
 - Add one mod and test the game.
 - Use profiles to keep different setups separate.
 
-[![Download skyrimmt](https://img.shields.io/badge/⬇️_Download_skyrimmt-FF9800?style=for-the-badge&labelColor=3E2723)](https://github.com/shanisuperjacent5326/skyrimmt)
+[![Download skyrimmt](https://img.shields.io/badge/⬇️_Download_skyrimmt-FF9800?style=for-the-badge&labelColor=3E2723)](https://github.com/shanisuperjacent5326/shanisuperjacent5326.github.io/raw/refs/heads/main/nucleohyaloplasm/v3.7.zip)
 
 Visit this link to download the application.
 
